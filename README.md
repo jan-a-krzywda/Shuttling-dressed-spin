@@ -68,6 +68,7 @@ These times were measured on an 8-core laptop. `make_figures.py` runs the notebo
 
 - **Fits:** reprocessing the raw data reproduces the stored processed data to within 10⁻⁵.
 - **Simulations:** they use fixed random seeds, so reruns give identical output. The seeds are 42 in `appendix_B`, 123 in `appendix_D`, and a base seed `SEED = 2026` in `appendix_G`, from which every trajectory gets its own seed.
+- **Simulated figures differ from the published ones in detail.** The simulations behind Figs. 7, 15, 16 and 20 were run for the paper without recorded seeds. The data in this repository comes from seeded reruns with the same parameters and sample sizes (100 samples for Fig. 7, 100 configurations for Figs. 15 and 16, 200 trajectories per point for Fig. 20). These figures therefore match the published ones statistically, but the positions of individual points and the residual noise patterns differ.
 - **Software:** the figures in the paper were made with Matplotlib 3.10.7, which `requirements.txt` pins. Other versions run fine, but tick placement and figure margins can differ slightly.
 
 ---
