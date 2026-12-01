@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+venv/
+.venv/
+env/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Raw data: downloaded from Zenodo with `python code/download_data.py`
+code/data/*
+!code/data/.gitkeep
+
+# Generated figures: rebuilt with `python code/make_figures.py`
+code/figures/*
+!code/figures/.gitkeep
+
+# Local pointers written by data_saver.py and the fig11 fit cache
+code/processed_data/*/*_latest.pkl
+code/processed_data/fig4/inferred_corr_*.pkl

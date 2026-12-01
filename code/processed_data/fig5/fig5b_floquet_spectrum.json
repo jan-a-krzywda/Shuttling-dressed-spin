@@ -1,0 +1,10 @@
+{
+  "saved_at": "2026-07-10T10:25:13.915072",
+  "figure_number": "fig5",
+  "description": "Floquet spectrum data for Figure 5b",
+  "n_datasets": 40,
+  "data_shape": [
+    40,
+    240
+  ]
+}

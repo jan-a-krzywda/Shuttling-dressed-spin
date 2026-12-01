@@ -1,0 +1,30 @@
+# ---------------------------------------------------------------------------
+# Stage 2: plotting (processed_data/ -> figures/)
+# ---------------------------------------------------------------------------
+numpy>=1.24
+scipy>=1.10
+pandas>=1.5
+# The submitted figures were produced with Matplotlib 3.10.7. Other versions
+# work, but tick placement and bounding boxes can differ slightly.
+matplotlib==3.10.7
+
+# Notebook execution (make_figures.py runs the notebooks with nbclient)
+jupyter>=1.0.0
+ipykernel>=6.0.0
+nbclient>=0.7
+nbformat>=5.7
+
+# ---------------------------------------------------------------------------
+# Stage 1: processing (raw HDF5 data from Zenodo -> processed_data/)
+# Only needed to rerun the notebooks in code/get_processed_data/.
+# The HDF5 reader is the vendored code/common_scripts/core_tools/, which needs:
+# ---------------------------------------------------------------------------
+h5py>=3.1.0
+xarray>=2023.1
+h5netcdf>=1.1
+qcodes>=0.40
+psycopg2-binary>=2.9
+tqdm>=4.0
+
+# Optional: speeds up the noise-correlation helper in common_scripts/correlation_fun.py
+# numba>=0.58
